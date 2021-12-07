@@ -8,7 +8,7 @@ S.NO	Docker Image
 6 To make a docker image, you have to write script in Dockerfile.	          
 7 Docker Images are used to package up applications and pre-configured server environments.	
      
- Docker Container
+ Docker Container.
 1 It is instance of the Image.
 2 Container is a real world entity.
 3 Containers are created any number of times using image.
