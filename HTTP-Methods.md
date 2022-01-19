@@ -47,3 +47,4 @@ IMPORTANT
 If you DELETE a resource, it is removed. Repeatedly calling DELETE on that resource will often return a 404 (NOT FOUND) status code since it was already removed and, therefore, is no longer findable.
 
 [About HTTP and HTTP methods](https://www.w3schools.com/tags/ref_httpmethods.asp)
+https://www.tutorialspoint.com/http/http_methods.htm
